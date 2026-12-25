@@ -1,0 +1,26 @@
+2026-12-14 21:19:32,780 - INFO - __main__ - Network Health Monitor started.
+2026-12-14 21:19:32,781 - ERROR - config - Config file not found: targets.json
+2026-12-14 21:19:32,781 - INFO - __main__ - Number of targets loaded: 0
+2026-12-14 21:19:32,786 - INFO - __main__ - Network Health Monitor finished.
+2026-12-14 21:33:59,509 - INFO - __main__ - Network Health Monitor started.
+2026-12-14 21:33:59,509 - ERROR - config - Config file not found: targets.json
+2026-12-14 21:33:59,511 - INFO - __main__ - Number of targets loaded: 0
+2026-12-14 21:33:59,515 - INFO - __main__ - Network Health Monitor finished.
+2026-12-14 21:38:19,775 - INFO - __main__ - Network Health Monitor started.
+2026-12-14 21:38:19,776 - INFO - __main__ - Number of targets loaded: 3
+2026-12-14 21:38:22,472 - WARNING - checks - Python.org is SLOW (code=200, 2695 ms)
+2026-12-14 21:38:22,912 - INFO - checks - Example is UP (code=200, 437 ms)
+2026-12-14 21:38:23,450 - ERROR - checks - Wikipedia is DOWN (code=403, 537 ms)
+2026-12-14 21:38:23,457 - INFO - __main__ - Network Health Monitor finished.
+2026-12-14 21:45:13,332 - INFO - __main__ - Network Health Monitor started.
+2026-12-14 21:45:13,332 - INFO - __main__ - Number of targets loaded: 3
+2026-12-14 21:45:13,739 - INFO - checks - Python.org is UP (code=200, 407 ms)
+2026-12-14 21:45:14,010 - INFO - checks - Example is UP (code=200, 266 ms)
+2026-12-14 21:45:14,269 - ERROR - checks - Wikipedia is DOWN (code=403, 256 ms)
+2026-12-14 21:45:14,278 - INFO - __main__ - Network Health Monitor finished.
+2026-12-14 21:48:45,595 - INFO - __main__ - Network Health Monitor started.
+2026-12-14 21:48:45,596 - INFO - __main__ - Number of targets loaded: 3
+2026-12-14 21:48:45,824 - INFO - checks - Python.org is UP (code=200, 227 ms)
+2026-12-14 21:48:46,050 - INFO - checks - Example is UP (code=200, 225 ms)
+2026-12-14 21:48:46,310 - ERROR - checks - Wikipedia is DOWN (code=403, 258 ms)
+2026-12-14 21:48:46,321 - INFO - __main__ - Network Health Monitor finished.
