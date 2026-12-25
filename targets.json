@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Python.org",
+    "url": "https://www.python.org",
+    "slow_ms": 800
+  },
+  {
+    "name": "Example",
+    "url": "https://example.com"
+  },
+  {
+    "name": "Wikipedia",
+    "url": "https://www.wikipedia.org",
+    "slow_ms": 30
+  }
+]
