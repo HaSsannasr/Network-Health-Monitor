@@ -1,5 +1,7 @@
 # Network Health Monitor — team README
 
+![Unit Tests](https://github.com/HaSsannasr/Network-Health-Monitor/actions/workflows/tests.yml/badge.svg)
+
 Checks a list of HTTP services, logs every check to the console and to
 `monitor.log`, classifies each one as **UP**, **SLOW** or **DOWN**, prints a
 summary table and saves it as `report.pdf`.
