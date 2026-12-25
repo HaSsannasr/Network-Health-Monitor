@@ -18,7 +18,7 @@ and that import comes from the **fpdf2** package, not the old `fpdf`.
 
 ## Run
 
-Run these from inside this `starter/` folder.
+Run these from the repository root folder:
 
 | Command | What it does |
 |---|---|
@@ -34,9 +34,6 @@ Output files (written to the folder you run from):
 - `monitor.log`: every check, with a time stamp
 - `report.pdf`: the summary table as a PDF
 - `history.json`: every round (`run_monitor.py` only)
-
-Colab: upload the `starter` folder, then
-`%cd starter`, `!pip install -r requirements.txt`, `!python main.py`.
 
 ## Rules (agreed by the team)
 
@@ -80,6 +77,7 @@ Colab: upload the `starter` folder, then
 | `run_monitor.py` | stretch (4) | Wires everything plus rounds and history |
 | `tests/` | 4. Resilience & docs | One test file per module |
 | `NOTES.md` | 4. Resilience & docs | Our decisions, for day 6 |
+| `docs/` | 4. Resilience & docs | Technical report, overview sheet, diagram, presentation deck, and sample outputs |
 
 ## Tests
 
@@ -101,3 +99,4 @@ connections can all be tested reliably. Files the tests write (`report.pdf`,
 | `test_logging_config.py` | file + console handlers, project filter, no duplicate handlers |
 | `test_history.py` | save/load, availability maths, broken history file |
 | `test_cli_and_run.py` | argparse defaults and bad values, 2 rounds end to end, missing config |
+
